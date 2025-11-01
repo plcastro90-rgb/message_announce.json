@@ -1,2 +1,4 @@
-# message_announce.json
-announce
+{
+  "message": "Hype City : AProveite a BETA",
+  "tile": 5000
+}
